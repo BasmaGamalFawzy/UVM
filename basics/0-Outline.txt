@@ -1,0 +1,17 @@
+exp1  -> Revision SV: Macros , Packages , library, Scope Resolution Operator ::
+exp2  -> Revision SV: Singleton Class & Eager Instantiation - Parameterized Class
+exp3  -> UVM Reporting Mechanism
+exp4  -> Objects: registering int, real, string, enum in the factory
+exp5  -> Objects: registering arrays in the factory + object override (X)
+exp6  -> Field Macros: copy - clone - create 
+exp7  -> Field Macros: print - sprint - do_print - convert2string  
+exp8  -> generic uvm tree extending uvm_component + building phase (done) + component override
+exp9  -> uvm common phases (X)
+exp10 -> uvm run-time phases (X)
+exp11 -> Configuration Database 
+exp12 -> TLM -> put 
+exp13 -> TLM -> get 
+exp14 -> TLM -> analysis port 
+exp15 -> coverage groups - function & code coverage
+
+
